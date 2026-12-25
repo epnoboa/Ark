@@ -1,0 +1,17 @@
+/* Portada del blog (se suma a articulo.css) */
+.hub{padding:clamp(2.5rem,7vw,5.5rem) 0 clamp(1rem,3vw,2rem)}
+.hub h1{font-size:clamp(2.35rem,5.4vw,4.25rem);line-height:1.03;letter-spacing:-.035em;max-width:15em}
+.grupo{margin-top:clamp(2.5rem,6vw,4.5rem);border-top:2px solid var(--ink)}
+.grupo h2{font-size:clamp(1.5rem,3vw,1.875rem);line-height:1.12;letter-spacing:-.025em;padding:1.35rem 0}
+.grupo ul{list-style:none;padding:0}
+.grupo a{display:grid;grid-template-columns:5.5rem 1fr;gap:1.25rem;align-items:center;padding:1.35rem 0;border-top:1px solid var(--line);text-decoration:none}
+.grupo svg{width:100%;height:auto}
+.grupo b{display:block;font-weight:650;font-size:clamp(1.1875rem,2.2vw,1.4375rem);line-height:1.22;letter-spacing:-.018em;text-wrap:balance}
+.grupo a span span{display:block;color:var(--mute);font-size:1.0313rem;line-height:1.5;margin-top:.4rem}
+@media(hover:hover){.grupo a:hover b{text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:4px}}
+@media(min-width:64rem){
+  .grupo{display:grid;grid-template-columns:17.5rem 1fr;gap:4.5rem;align-items:start}
+  .grupo h2{position:sticky;top:var(--head)}
+  .grupo a{grid-template-columns:9rem 1fr;gap:2.5rem;padding:1.75rem 0}
+  .grupo li:first-child a{border-top:0}
+}

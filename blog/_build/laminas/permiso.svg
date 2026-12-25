@@ -1,0 +1,13 @@
+<svg viewBox="0 0 480 420" role="img" aria-labelledby="lt" fill="none" stroke="#14202c" stroke-width="2" font-family="Schibsted Grotesk,Arial,sans-serif">
+<title id="lt">Corte de una casa de dos pisos dentro de su terreno, con las medidas de altura y retiros</title>
+<path d="M20 330h440" stroke-width="3"/>
+<path d="M56 330V252M424 330V252" stroke-dasharray="7 6" stroke="#56616c"/>
+<path d="M120 330V112l120-52 120 52v218" stroke-width="3" stroke-linejoin="round"/>
+<path d="M104 119 240 60l136 59" stroke-width="3"/>
+<path d="M120 222h240M120 230h240M120 124h240"/>
+<path d="M240 230v100M282 124v98"/>
+<path d="M150 330v-66h34v66M264 258h62v38h-62zM295 258v38M150 146h56v42h-56zM178 146v42M308 146h30v42h-30z"/>
+<path d="M126 330l14 14M156 330l14 14M186 330l14 14M216 330l14 14M246 330l14 14M276 330l14 14M306 330l14 14M336 330l14 14" stroke-width="1.5" stroke="#56616c"/>
+<g stroke="#a85408" stroke-width="2"><path d="M400 60v270M392 60h16M392 330h16"/><path d="M56 368h64M56 360v16M120 360v16M360 368h64M360 360v16M424 360v16M120 368h240" /></g>
+<g fill="#14202c" stroke="none" font-size="17" font-weight="600"><text x="411" y="200">Altura</text><text x="88" y="398" text-anchor="middle">Retiro</text><text x="392" y="398" text-anchor="middle">Retiro</text><text x="240" y="398" text-anchor="middle">Frente construido</text><text x="56" y="240" text-anchor="middle" fill="#56616c">Lindero</text></g>
+</svg>
