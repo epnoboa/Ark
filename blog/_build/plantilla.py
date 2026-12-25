@@ -4,7 +4,7 @@ import json, pathlib, html, re, unicodedata
 
 BASE = pathlib.Path(__file__).resolve().parent
 OUT = BASE.parent
-DOM = "https://arknoboa.com"
+DOM = "https://www.arknoboa.com"  # arknoboa.com redirige aquí
 WA = "https://wa.me/593963970803"
 LOGO = ('<svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="40" fill="#0f2540"/>'
         '<path fill="#f3f1ec" d="M91 365V73l165 175L421 73v292h-58V220L256 332 149 220v145z"/>'
