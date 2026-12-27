@@ -1,18 +1,18 @@
 /* Google Tag Manager · Arq. Mario Noboa
    Un solo archivo para toda la página (principal y blog).
-   El contenedor ya tiene conectado Google Analytics; otras etiquetas se añaden
-   dentro de Tag Manager, sin tocar la página. */
-var ID_GTM = 'GTM-52N26885';
-var ID_ANALYTICS = 'G-KTE1F3VDW9';
+   Google Analytics se conecta dentro de Tag Manager (etiqueta de Google con su
+   ID G-...): estos eventos le llegan solos, sin tocar la página. */
+var ID_GTM = 'GTM-TXN7F6S3';
 
 (function () {
   // Solo mide en el dominio real: las vistas previas de Vercel no ensucian los datos.
   if (!/(^|\.)arknoboa\.com$/.test(location.hostname)) return;
 
   window.dataLayer = window.dataLayer || [];
-  // Este formato llega directo a Analytics; un push simple solo lo ve Tag Manager.
-  function evento(nombre, datos) { datos.send_to = ID_ANALYTICS; gtag('event', nombre, datos); }
   window.gtag = window.gtag || function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  // En este formato los eventos llegan al Analytics conectado en el contenedor.
+  function evento(nombre, datos) { gtag('event', nombre, datos); }
   dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
   var s = document.createElement('script');
   s.async = true;
