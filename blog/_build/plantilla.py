@@ -28,6 +28,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preload" href="fuentes/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="articulo.css">{css}
 {schema}
+<script src="/medicion.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenido">Saltar al contenido</a>
