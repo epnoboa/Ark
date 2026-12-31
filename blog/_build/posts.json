@@ -4,10 +4,10 @@
   "cat": "Permisos de construcción",
   "title": "Permiso de construcción en Guayaquil: requisitos, costo y pasos",
   "h1": "Permiso de construcción en Guayaquil: requisitos, costo y pasos",
-  "desc": "Qué permiso necesita tu obra en Guayaquil según los metros, requisitos vigentes, cómo se calcula la tasa, cuánto dura y qué pasa si construyes sin él.",
-  "excerpt": "Qué registro necesita tu obra según los metros, requisitos, tasa, vigencia y multas.",
-  "date": "2026-12-23",
-  "date_txt": "24 de diciembre de 2026",
+  "desc": "Qué permiso necesita tu obra en Guayaquil según los metros, qué documentos te piden, cómo se calcula lo que pagas, cuánto dura y qué pasa sin él.",
+  "excerpt": "Cuál le toca a tu obra, qué documentos preparar y cuánto se paga.",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
   "read": 7,
   "wam": "el permiso de construcción",
@@ -17,23 +17,23 @@
   "faq": [
    [
     "¿Cómo se llama el permiso de construcción en Guayaquil?",
-    "Se llama registro de construcción. Se pide en línea, en el portal del Municipio de Guayaquil, dentro de Trámites de edificaciones."
+    "El Municipio lo llama registro de construcción. Se pide en línea, dentro de Trámites de edificaciones."
    ],
    [
     "¿Cuánto cuesta el permiso de construcción en Guayaquil?",
-    "La ordenanza fija una tasa del dos por mil del presupuesto de la obra, que se calcula multiplicando el área por el costo por metro cuadrado que define el Municipio. Los planos, los estudios y los honorarios del profesional se pagan aparte."
+    "El Municipio multiplica los metros que vas a construir por un valor que tiene establecido para tu tipo de vivienda, y cobra el 0,2 % de ese resultado (dos por mil). Los planos, los estudios y el profesional se pagan aparte."
    ],
    [
     "¿Cuánto dura el permiso de construcción?",
-    "Tres años para obras de hasta 350 m², cuatro años para obras de más de 350 y hasta 1.000 m², y cinco años para las de más de 1.000 m². Se puede pedir una sola prórroga, antes de que caduque."
+    "Tres años para obras de hasta 350 m², cuatro años si tienen más de 350 y hasta 1.000 m², y cinco años si pasan de 1.000 m². Puedes pedir una sola prórroga, antes de que se venza."
    ],
    [
     "¿Necesito permiso para subir un segundo piso?",
-    "Sí. Si el aumento supera 40 m², necesitas un registro de construcción por aumento o remodelación. Hasta 40 m² puede tramitarse como obra menor, una sola vez y sin cambiar uso, densidad ni fachada, que en un segundo piso casi nunca se cumple."
+    "Sí. Si el aumento pasa de 40 m², pides un registro por aumento o remodelación. Si es más pequeño, puede no entrar como obra menor cuando cambia la fachada."
    ],
    [
     "¿Puedo remodelar por dentro sin permiso de construcción?",
-    "Si no tocas la estructura, se tramita como obra menor: no necesita registro de construcción, pero sí una solicitud en línea antes de empezar."
+    "Si no tocas la estructura (columnas, vigas y losas), se tramita como obra menor. No necesitas registro de construcción, pero sí una solicitud en línea antes de empezar."
    ]
   ],
   "sources": [
@@ -44,7 +44,7 @@
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-79.pdf\">Municipio de Guayaquil: Gaceta 79, sexta reforma a la ordenanza de regularización de edificaciones (30 jun 2026)</a>"
   ],
   "code": "B6",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/permiso.svg",
   "lamina_pie": "Altura, retiros y área: tres límites que la norma fija para tu predio y que conviene conocer antes de dibujar.",
   "claves": [
@@ -58,7 +58,7 @@
    ],
    [
     "Tasa municipal",
-    "2 por mil del presupuesto"
+    "0,2 % del valor de obra que fija el Municipio"
    ],
    [
     "Dura",
@@ -72,9 +72,9 @@
   "slug": "permiso-de-construccion-samborondon-duran",
   "cat": "Permisos",
   "title": "Permiso de construcción en Samborondón y Durán: requisitos",
-  "h1": "Permiso de construcción en Samborondón y Durán: requisitos y diferencias con Guayaquil",
-  "desc": "Requisitos del permiso de construcción en Samborondón, con la ordenanza de 2025, y en Durán: documentos, dónde se ingresa, tasas y qué hacer si ya construiste.",
-  "excerpt": "Qué piden Samborondón y Durán, dónde se ingresa y qué hacer si ya construiste.",
+  "h1": "Permiso de construcción en Samborondón y Durán: qué te piden y por dónde empezar",
+  "desc": "Permiso de construcción en Samborondón y Durán: qué documentos te piden en cada municipio, para qué sirven, cuánto dura y qué hacer si ya construiste.",
+  "excerpt": "Qué te piden en cada cantón, para qué sirve cada documento y por dónde empezar.",
   "read": 5,
   "wam": "un permiso de construcción en Samborondón o Durán",
   "cta_h": "¿Tu terreno está en Samborondón o Durán?",
@@ -82,35 +82,35 @@
   "cta_btn": "Consultar mi caso",
   "faq": [
    [
-    "¿El permiso de Guayaquil sirve en Samborondón o Durán?",
-    "No. El permiso se pide en el Municipio donde está el terreno, y cada uno tiene su ordenanza."
+    "¿El permiso de un municipio sirve en otro?",
+    "No. El permiso se pide en el Municipio donde está el terreno, y cada uno tiene sus propias reglas."
    ],
    [
     "¿Cuánto dura el permiso de construcción en Samborondón?",
-    "Tres años desde su emisión. El pago inicial incluye un año de fiscalización; si la obra sigue, la fiscalización se renueva y se paga cada año."
+    "Tres años. El pago inicial cubre un año de control de la obra. Si dura más, ese control se renueva y se paga cada año."
    ],
    [
-    "¿Qué pide el Municipio de Durán para una casa?",
-    "Oficio, predial del año, formulario de permiso, formulario del INEC, licencia urbanística vigente, carta de responsabilidad técnica notariada, registro patronal del profesional y planos impresos y en DWG."
+    "¿Qué necesito primero para construir en Durán?",
+    "La licencia urbanística. Confirma las medidas de tu terreno y dice cuántos pisos y metros puedes construir. Después presentas los planos y los formularios del permiso."
    ],
    [
     "¿Se puede regularizar una casa en Durán?",
-    "Sí. Existe la regularización de permiso de construcción con planos en zona residencial, con una tasa mayor que la del permiso normal."
+    "Existe un trámite para solicitarlo cuando la casa se construyó sin permiso. Pide planos, fotos a color y un profesional responsable, y su tasa es más alta que la del permiso normal."
    ]
   ],
   "sources": [
    "<a href=\"https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYzA0NDk2OTUtN2M0OS00YTg5LTliYmQtOWJkYThjNmRjNDYxLnBkZiJ9\">Registro Oficial, Edición Especial 367: Ordenanza de Edificaciones y Regulación Urbana de Samborondón (9 jul 2025)</a>",
-   "<a href=\"https://www.gob.ec/sites/default/files/sign/procedure-GADMCD-002-20261010191919-20451688-signed.pdf\">gob.ec: Permiso de construcción con planos, residencial unifamiliar (Durán)</a>",
-   "<a href=\"https://www.gob.ec/sites/default/files/sign/procedure-GADMCD-014-20261010191919-20451700-signed.pdf\">gob.ec: Regularización de permiso de construcción en zona residencial (Durán)</a>",
+   "<a href=\"https://www.gob.ec/gadmcd/tramites/emision-permiso-construccion-planos-residencial-unifamiliar\">gob.ec: Permiso de construcción con planos, residencial unifamiliar (Durán, actualizada el 27 oct 2025)</a>",
+   "<a href=\"https://www.gob.ec/gadmcd/tramites/regularizacion-permiso-construccion-planos-zona-residencial\">gob.ec: Regularización de permiso de construcción en zona residencial (Durán, actualizada el 27 oct 2025)</a>",
    "<a href=\"https://bomberossamborondon.gob.ec/index.php/2018/05/16/ingenieria-y-proyectos/\">Cuerpo de Bomberos de Samborondón: Ingeniería y proyectos</a>",
-   "<a href=\"https://www.guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202019-2023/Gaceta%2044.pdf\">Municipio de Guayaquil: Gaceta 44, Ordenanza General de Edificaciones y Construcciones (24 ene 2022)</a> y <a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-16.pdf\">su primera reforma (Gaceta 16)</a>"
+   "<a href=\"https://www.gob.ec/gadmcd/tramites/emision-licencia-urbanistica-residencial\">gob.ec: Emisión de licencia urbanística residencial (Durán)</a>"
   ],
-  "date": "2026-12-24",
-  "date_txt": "24 de diciembre de 2026",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/cantones.svg",
-  "lamina_pie": "Esquema sin escala. Los ríos separan tres cantones, y cada uno tiene su propio Municipio y sus reglas.",
+  "lamina_pie": "Esquema sin escala. Cada cantón tiene su propio Municipio, con sus requisitos y sus tasas.",
   "grupo": "Voy a construir",
   "claves": [
    [
@@ -118,16 +118,16 @@
     "Dirección de Edificaciones"
    ],
    [
-    "Vigencia ahí",
-    "3 años"
-   ],
-   [
     "Durán",
-    "Trámite presencial"
+    "En persona, en ventanilla"
    ],
    [
-    "Pide primero",
+    "Primero, en Durán",
     "Licencia urbanística"
+   ],
+   [
+    "Dura en los dos",
+    "3 años"
    ]
   ]
  },
@@ -135,33 +135,33 @@
   "slug": "cuanto-cuesta-construir-una-casa-en-guayaquil",
   "cat": "Costos de construcción",
   "title": "¿Cuánto cuesta construir una casa en Guayaquil? Precio por m²",
-  "h1": "¿Cuánto cuesta construir una casa en Guayaquil? Lo que incluye y lo que no el precio por m²",
-  "desc": "Precio de referencia del metro cuadrado en Guayaquil, ejemplo de una casa de 100 m², qué cambia con dos pisos y los costos que ese precio no incluye.",
-  "excerpt": "Precio por m² de referencia, ejemplo de una casa de 100 m² y los costos que casi nadie suma al presupuesto.",
-  "date": "2026-12-23",
-  "date_txt": "24 de diciembre de 2026",
+  "h1": "¿Cuánto cuesta construir una casa en Guayaquil? Precio por m² y lo que no incluye",
+  "desc": "Precio de referencia por m² en Guayaquil, ejemplo de una casa de 100 m², qué cambia con dos pisos y qué gastos debes sumar antes de construir.",
+  "excerpt": "Precio por m² de referencia, en qué se va el dinero y qué gastos sumar aparte.",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
   "read": 6,
   "wam": "el presupuesto para construir mi casa",
-  "cta_h": "¿Vas a construir o subir un piso?",
-  "cta_p": "Escríbeme con las medidas de tu terreno y lo que quieres construir. Te digo qué cabe según la norma de tu sector y qué necesitas antes del primer ladrillo.",
+  "cta_h": "¿Quieres saber cuánto costaría tu casa?",
+  "cta_p": "Escríbeme con las medidas de tu terreno, cuántos cuartos necesitas y cuánto piensas invertir. Te digo qué permite tu sector y cómo preparar un presupuesto sobre planos.",
   "cta_btn": "Consultar mi proyecto",
   "faq": [
    [
     "¿Cuánto cuesta construir una casa de 100 m² en Guayaquil?",
-    "Con acabado estándar, entre $45.000 y $55.000 solo de obra, según los rangos de referencia de 2026. Ese valor no incluye terreno, estudio de suelo, planos, permiso, supervisión ni imprevistos. El costo real sale de un presupuesto hecho sobre planos."
+    "Desde unos $35.000 hasta más de $70.000, según los acabados y el proyecto. Con acabados estándar, las guías comerciales de 2026 hablan de $45.000 a $55.000. Son valores orientativos de la obra: no incluyen terreno, estudios, planos, permiso ni imprevistos."
    ],
    [
     "¿Cuánto cuesta construir una casa de dos pisos?",
-    "No cuesta el doble que una de un piso, porque comparte terreno y cubierta, pero suma escalera, losa y una estructura más exigente. El precio por m² suele ser parecido o algo mayor que el de una planta."
+    "Agregar un segundo piso del mismo tamaño no necesariamente duplica el costo. Se aprovechan el terreno y la cubierta, pero se suman escalera, losa y una estructura más fuerte. El valor real sale de un presupuesto hecho sobre los planos."
    ],
    [
     "¿El permiso de construcción tiene costo?",
-    "Sí. La ordenanza de Guayaquil fija una tasa del dos por mil del presupuesto que calcula el Municipio. Aparte se pagan los planos y el profesional responsable."
+    "Sí. En Guayaquil el Municipio cobra el 0,2 % de un valor de obra que calcula con sus propias tablas. Los planos y el profesional se pagan aparte."
    ],
    [
     "¿Puedo construir sin permiso si es algo pequeño?",
-    "Un aumento de hasta 40 m² se tramita como obra menor: sin registro de construcción, pero con solicitud en línea. Se permite una sola vez y sin cambiar el uso, la densidad ni la fachada. Lo ya construido debe estar registrado en su totalidad."
+    "Un aumento de hasta 40 m² puede ir como obra menor, con una solicitud en línea. Se permite una sola vez, si la casa consta completa en el Municipio y si no cambias el uso, el número de viviendas ni la fachada."
    ]
   ],
   "sources": [
@@ -171,25 +171,25 @@
    "<a href=\"https://www.guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202019-2023/Gaceta%2044.pdf\">Municipio de Guayaquil: Gaceta 44, Ordenanza General de Edificaciones y Construcciones (24 ene 2022)</a> (artículos 57, 104, 105 y 106)",
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-16.pdf\">Municipio de Guayaquil: Gaceta 16, primera reforma a la Ordenanza General de Edificaciones y Construcciones (19 dic 2023)</a> (artículo 15)"
   ],
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/costos.svg",
-  "lamina_pie": "Reparto de referencia del costo de obra. Casi la mitad se va en lo que no se ve.",
+  "lamina_pie": "Reparto de referencia del costo de obra, según una guía comercial de 2026.",
   "grupo": "Voy a construir",
   "claves": [
    [
-    "Estándar, por m²",
-    "$450 a $550"
+    "Rango general, 100 m²",
+    "$35.000 a $70.000 o más"
    ],
    [
-    "Casa de 100 m²",
+    "Acabados estándar",
     "$45.000 a $55.000"
    ],
    [
-    "Incluye",
-    "Solo la obra"
+    "Son valores",
+    "Orientativos, solo de obra"
    ],
    [
-    "Suma aparte",
+    "Se suma aparte",
     "Terreno, planos y permiso"
    ]
   ]
@@ -199,44 +199,44 @@
   "cat": "Regularización",
   "title": "Regularización de viviendas en Guayaquil: requisitos 2027",
   "h1": "Regularización de viviendas en Guayaquil: requisitos, plazo y casos que quedan fuera",
-  "desc": "Regularización de viviendas en Guayaquil hasta el 30 de junio de 2027: requisitos de la reforma vigente, quién firma, pasos en línea y casos que quedan fuera.",
-  "excerpt": "Quién entra, qué documentos piden, cómo se hace en el portal y los casos que no pueden regularizar.",
-  "date": "2026-12-23",
-  "date_txt": "24 de diciembre de 2026",
+  "desc": "Regularización de viviendas en Guayaquil hasta el 30 de junio de 2027: qué significa, quién puede pedirla, qué documentos necesitas y qué casas quedan fuera.",
+  "excerpt": "Qué significa regularizar, quién puede pedirla, qué documentos necesitas y qué casas quedan fuera.",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
   "read": 5,
   "wam": "la regularización de mi casa",
   "cta_h": "¿No sabes si tu casa entra?",
-  "cta_p": "Mándame por WhatsApp una foto de la fachada y cuéntame qué construiste y cuándo. Te digo si entra en la regularización o qué paso te falta antes.",
+  "cta_p": "Mándame por WhatsApp una foto de la fachada y cuéntame qué construiste y cuándo. Te digo si tu caso parece entrar en la regularización o qué paso te falta antes.",
   "cta_btn": "Revisar mi caso",
   "faq": [
    [
     "¿Hasta cuándo hay plazo para regularizar en Guayaquil?",
-    "Hasta el 30 de junio de 2027, para edificaciones concluidas hasta el 3 de agosto de 2022."
+    "Hasta el 30 de junio de 2027, para casas terminadas hasta el 3 de agosto de 2022."
    ],
    [
     "¿Necesito un arquitecto para regularizar mi casa?",
-    "La firma de un profesional es obligatoria cuando el área declarada es de 50 m² o más."
+    "La firma de un profesional de la construcción es obligatoria si declaras 50 m² o más."
    ],
    [
     "¿Puedo regularizar si mi terreno no tiene escritura?",
-    "No, salvo en predios de programas municipales de legalización. Primero se legaliza el terreno."
+    "No, salvo en las legalizaciones que hace el Municipio. Primero se resuelve el terreno."
    ],
    [
     "¿Se puede regularizar una casa heredada entre hermanos?",
-    "Sí. La reforma vigente permite que cualquiera de los copropietarios inicie el trámite. Antes, los herederos deben constar en el Registro de la Propiedad."
+    "Sí. Cualquiera de los copropietarios puede iniciar el trámite. Antes, los herederos deben constar en el Registro de la Propiedad."
    ],
    [
     "¿Cuánto cuesta regularizar una casa?",
-    "El trabajo del profesional depende de los metros construidos, los pisos y si hay que medir la casa desde cero. Los valores que cobre el Municipio se confirman al ingresar la solicitud. Por WhatsApp te doy una cotización para tu caso."
+    "Hay dos gastos posibles. El trabajo del profesional depende de los metros, los pisos y si hay que medir la casa desde cero. Lo que pueda cobrar el Municipio se pregunta al ingresar la solicitud."
    ]
   ],
   "sources": [
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-79.pdf\">Municipio de Guayaquil: Gaceta 79, sexta reforma a la ordenanza de regularización de edificaciones (30 jun 2026)</a>",
-   "<a href=\"https://eldiario.ec/guayaquil/guayaquil-amplia-hasta-junio-de-2027-el-plazo-para-actualizar-el-catastro-y-regularizar-viviendas-sin-registro-30062026/\">El Diario: Guayaquil amplía hasta junio de 2027 el plazo para regularizar viviendas (30 jun 2026)</a>",
-   "<a href=\"https://tramites4.guayaquil.gob.ec/\">Municipio de Guayaquil: Servicios en línea</a>"
+   "<a href=\"https://tramites4.guayaquil.gob.ec/\">Municipio de Guayaquil: Servicios en línea</a>",
+   "<a href=\"https://eldiario.ec/guayaquil/guayaquil-amplia-hasta-junio-de-2027-el-plazo-para-actualizar-el-catastro-y-regularizar-viviendas-sin-registro-30062026/\">El Diario: Guayaquil amplía hasta junio de 2027 el plazo para regularizar viviendas (30 jun 2026)</a>"
   ],
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/regularizacion.svg",
   "lamina_pie": "La regularización registra lo que está construido y todavía no consta en Catastro.",
   "grupo": "Ya construí",
@@ -265,29 +265,29 @@
   "cat": "Inspección final",
   "title": "Inspección final en Guayaquil, Samborondón, Durán y Daule",
   "h1": "Inspección final de construcción en Guayaquil, Samborondón, Durán y Daule",
-  "desc": "Qué documentos pide cada Municipio para la inspección final, cuánto cuesta en Guayaquil y qué hacer si terminaste tu casa hace años y nunca la pediste.",
-  "excerpt": "Qué revisa el Municipio, qué te piden en cada cantón y qué hacer si terminaste hace años.",
+  "desc": "Inspección final de construcción: qué revisa el Municipio cuando terminas tu casa y qué documentos te piden en Guayaquil, Samborondón, Durán y Daule.",
+  "excerpt": "Qué revisan cuando terminas tu casa, qué pasa si algo cambió y qué te piden en cada cantón.",
   "read": 6,
   "wam": "la inspección final de mi casa",
-  "cta_h": "¿Terminaste tu casa y no sabes si quedó cerrada?",
+  "cta_h": "¿Terminaste tu casa y no sabes si cerraste el permiso?",
   "cta_p": "Mándame por WhatsApp el número de tu permiso o una foto de los planos aprobados. Te digo si puedes pedir la inspección final o qué va primero.",
   "cta_btn": "Revisar mi permiso",
   "faq": [
    [
     "¿Qué es la inspección final de construcción?",
-    "Es el trámite con el que el Municipio verifica que lo construido coincide con los planos aprobados y que la edificación es habitable y segura."
+    "Es la revisión con la que el Municipio comprueba que construiste lo aprobado y que la casa es segura para vivir."
    ],
    [
     "¿Cuánto cuesta la inspección final en Guayaquil?",
-    "Si la obra pasó por fedatario, no se paga. En los demás casos la ordenanza fija una tasa del dos por mil del avalúo de la edificación."
+    "Si la obra tuvo fedatario, no pagas la tasa municipal, aunque el servicio del fedatario tiene su propio costo. Si no lo tuvo, el Municipio cobra el 0,2 % del valor que le asigna a la construcción."
    ],
    [
     "¿Qué documentos piden para una casa en Guayaquil?",
-    "Para una o dos viviendas, la ficha de habitabilidad. Si la edificación tiene tres pisos o más, 200 m² o más, o cambió la estructura, también piden planos estructurales y carta notariada de un ingeniero civil."
+    "Para una o dos viviendas, la ficha de habitabilidad. La ordenanza añade planos estructurales y carta de un ingeniero civil en proyectos desde tres pisos, desde 200 m² o con cambios en la estructura: confirma si te aplica."
    ],
    [
     "¿Qué pasa si construí algo distinto a los planos aprobados?",
-    "Primero se tramita la modificación de planos o el registro del aumento, y después se pide la inspección final."
+    "Primero se actualizan los papeles, con la modificación de planos o el registro del aumento. Después se pide la inspección final."
    ]
   ],
   "sources": [
@@ -300,10 +300,10 @@
    "<a href=\"https://www.gob.ec/gadmc-daule/tramites/emision-inspeccion-final-habitabilidad\">gob.ec: Emisión de inspección final y habitabilidad (Daule)</a>",
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-79.pdf\">Municipio de Guayaquil: Gaceta 79, sexta reforma a la ordenanza de regularización de edificaciones (30 jun 2026)</a>"
   ],
-  "date": "2026-12-24",
-  "date_txt": "24 de diciembre de 2026",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/inspeccion.svg",
   "lamina_pie": "La inspección compara el plano aprobado con la obra. Un aumento que no está en el plano se resuelve antes.",
   "grupo": "Ya construí",
@@ -314,15 +314,15 @@
    ],
    [
     "Compara",
-    "Plano y construcción"
+    "Los planos con la casa"
    ],
    [
     "En Guayaquil",
-    "En línea"
+    "Se pide en línea"
    ],
    [
     "Si algo cambió",
-    "Primero, el plano"
+    "Primero se actualiza el plano"
    ]
   ]
  },
@@ -332,8 +332,8 @@
   "cat": "Levantamientos y planos",
   "title": "Levantamiento arquitectónico de una casa: qué es e incluye",
   "h1": "Levantamiento arquitectónico de una casa: qué es, para qué trámites sirve y de qué depende el precio",
-  "desc": "Qué es un levantamiento arquitectónico, qué incluye, qué trámites de Guayaquil lo necesitan y de qué depende su precio.",
-  "excerpt": "El plano real de tu casa: qué incluye, qué trámites lo piden y de qué depende el precio.",
+  "desc": "Qué es un levantamiento arquitectónico, qué planos recibes, para qué trámites de Guayaquil te sirve y de qué depende su precio.",
+  "excerpt": "Los planos de tu casa como es hoy: qué recibes, para qué te sirven y de qué depende el precio.",
   "read": 5,
   "wam": "un levantamiento de mi casa",
   "cta_h": "¿Tu casa no tiene planos?",
@@ -342,19 +342,19 @@
   "faq": [
    [
     "¿Qué es un levantamiento arquitectónico?",
-    "Es la medición en sitio de una construcción existente para dibujarla tal como está: plantas, cortes, fachadas, implantación y cuadro de áreas."
+    "Es medir una casa que ya existe y dibujar sus planos tal como está hoy."
    ],
    [
     "¿Cuál es la diferencia con un levantamiento topográfico?",
-    "El topográfico mide el terreno: linderos, coordenadas y niveles. El arquitectónico mide lo construido. Algunos trámites piden los dos."
+    "El arquitectónico mide la construcción. El topográfico mide el terreno: sus límites y su forma exacta."
    ],
    [
     "¿Cuánto cuesta un levantamiento arquitectónico?",
-    "Depende de los metros construidos, los pisos, la complejidad de la casa, el trámite para el que se usa y si hace falta topografía."
+    "No hay una tarifa fija. Depende del tamaño, los pisos, la forma de la casa, el trámite y si también hay que medir el terreno."
    ],
    [
-    "¿Para qué trámites lo necesito?",
-    "Para la regularización de vivienda, la propiedad horizontal, permisos de ampliación o remodelación, la inspección final con cambios y la división de solar."
+    "¿Con los planos mi casa ya queda regularizada?",
+    "No. Los planos muestran lo que hay construido. Si falta registrar algo en el Municipio, la regularización es un trámite aparte."
    ]
   ],
   "sources": [
@@ -363,29 +363,29 @@
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-16.pdf\">Municipio de Guayaquil: Gaceta 16, primera reforma a la Ordenanza General de Edificaciones y Construcciones (19 dic 2023)</a>",
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-79.pdf\">Municipio de Guayaquil: Gaceta 79, sexta reforma a la ordenanza de regularización de edificaciones (30 jun 2026)</a>"
   ],
-  "date": "2026-12-24",
-  "date_txt": "24 de diciembre de 2026",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/levantamiento.svg",
   "lamina_pie": "Planta de ejemplo: cada ambiente medido y dibujado como está hoy.",
   "grupo": "Ya construí",
   "claves": [
    [
     "Qué es",
-    "Medir y dibujar lo que existe"
+    "Medir y dibujar tu casa"
    ],
    [
-    "Entrega",
-    "Planos y archivo DWG"
+    "Recibes",
+    "Planos y archivo digital"
    ],
    [
-    "Sirve para",
+    "Te sirve para",
     "Regularizar o ampliar"
    ],
    [
     "El precio depende de",
-    "Área, pisos y uso"
+    "Tamaño, forma y trámite"
    ]
   ]
  },
@@ -395,9 +395,9 @@
   "cat": "División de solar",
   "title": "División de solar en Guayaquil: requisitos 2026 y pasos",
   "h1": "División de solar en Guayaquil: requisitos y cómo saber si tu terreno se puede dividir",
-  "desc": "Requisitos para dividir un solar en Guayaquil según la ordenanza de 2026: los dos pasos, la tasa, el margen del 2,5 % en las medidas y qué hacer si es heredado.",
-  "excerpt": "La ordenanza nueva de 2026, explicada: requisitos, tasa y cómo saber si tu terreno se puede partir.",
-  "read": 5,
+  "desc": "División de solar en Guayaquil con la ordenanza de 2026: cómo saber si tu terreno se puede dividir, qué te piden, cuánto se paga y qué hacer si es heredado.",
+  "excerpt": "Cómo saber si tu terreno se puede dividir, qué documentos te piden y cuánto se paga.",
+  "read": 6,
   "wam": "dividir mi terreno",
   "cta_h": "¿Tu terreno se puede dividir?",
   "cta_p": "Mándame la escritura o la ubicación del predio y cuántos lotes quieres. Te digo si la norma de tu sector lo permite antes de que gastes en escrituras.",
@@ -405,40 +405,40 @@
   "faq": [
    [
     "¿Cómo sé si mi terreno se puede dividir en Guayaquil?",
-    "Con la consulta de factibilidad. El Municipio revisa que cada lote tenga salida a una vía pública, servicios y el frente y área mínimos de tu sector."
+    "Con la consulta de factibilidad, que es preguntarle al Municipio antes de gastar en escrituras. Revisa que cada lote salga a una calle, tenga servicios y cumpla el tamaño mínimo de tu sector."
    ],
    [
     "¿Cuánto cuesta dividir un solar en Guayaquil?",
-    "La tasa municipal de aprobación es el dos por mil del avalúo catastral del terreno. Aparte se pagan topografía, planos, escritura e inscripción."
+    "El Municipio cobra el 0,2 % del valor del terreno en Catastro. Para un terreno de $40.000 serían $80. Aparte pagas la medición, los planos, la escritura y la inscripción."
    ],
    [
     "¿Cuántos lotes puedo sacar de un terreno?",
-    "Hasta 10 en suelo urbano. Con más se aplican las reglas de urbanización. El número real depende del frente y el área mínimos de tu sector."
+    "Hasta 10 en suelo urbano y hasta 20 en zonas industriales que cumplan los indicadores del plan de uso de suelo. El número real depende del tamaño mínimo de lote en tu sector."
    ],
    [
     "¿Tengo que ceder parte del terreno al Municipio?",
-    "No, si la división no tiene fines de urbanización. La ordenanza de 2026 no exige en ese caso la cesión del 15 % ni la compensación en dinero."
+    "No, si es un fraccionamiento sin fines de urbanización. En ese caso la ordenanza no exige ceder el 15 % ni compensarlo en dinero."
    ],
    [
     "¿Puedo dividir un terreno heredado?",
-    "Sí. Los herederos deben constar en el Registro de la Propiedad y la partición necesita la autorización del Municipio."
+    "Sí, si cumple las reglas del Municipio. Primero los herederos deben constar en el Registro de la Propiedad, y luego se pide la autorización para dividir."
    ]
   ],
   "sources": [
-   "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-72.pdf\">Municipio de Guayaquil: Gaceta 72, ordenanza de fraccionamiento, fusión, validación y urbanización de predios (27 feb 2026)</a>",
+   "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-72.pdf\">Municipio de Guayaquil: Gaceta 72, ordenanza de fraccionamiento, fusión, validación y urbanización de predios (27 feb 2026; Registro Oficial, Edición Especial 1136, 6 mar 2026)</a>",
    "<a href=\"https://www.gob.ec/gadmg/tramites/calificacion-factibilidad-division-fusion-predio-urbano\">gob.ec: Calificación de factibilidad de división o fusión</a> y <a href=\"https://www.gob.ec/gadmg/tramites/aprobacion-division-fusion-solar\">Aprobación de división o fusión de solar</a> (fichas anteriores a la ordenanza de 2026)"
   ],
-  "date": "2026-12-24",
-  "date_txt": "24 de diciembre de 2026",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/division.svg",
-  "lamina_pie": "Cada lote nuevo necesita su propia salida a una vía pública.",
+  "lamina_pie": "Cada lote nuevo necesita su propia salida a la calle.",
   "grupo": "Quiero dividir o repartir",
   "claves": [
    [
     "Norma vigente",
-    "Febrero de 2026"
+    "Ordenanza de 2026"
    ],
    [
     "Se hace en",
@@ -446,10 +446,10 @@
    ],
    [
     "Tasa",
-    "2 por mil del avalúo"
+    "0,2 % del valor en Catastro"
    ],
    [
-    "Máximo",
+    "Máximo urbano",
     "10 lotes"
    ]
   ]
@@ -459,10 +459,10 @@
   "slug": "propiedad-horizontal-guayaquil",
   "cat": "Propiedad horizontal",
   "title": "Propiedad horizontal en Guayaquil: requisitos y pasos",
-  "h1": "Propiedad horizontal en Guayaquil: requisitos y pasos en el orden correcto",
-  "desc": "Requisitos de la propiedad horizontal en el Municipio de Guayaquil, qué son las alícuotas y qué hacer primero si tu casa tiene pisos sin registrar.",
-  "excerpt": "Para vender o heredar cada piso por separado: requisitos, alícuotas y el orden correcto.",
-  "read": 6,
+  "h1": "Propiedad horizontal en Guayaquil: qué es, requisitos y por dónde empezar",
+  "desc": "Propiedad horizontal en Guayaquil: qué es, cuándo te sirve, qué documentos te piden, qué son las alícuotas y qué hacer si un piso no está registrado.",
+  "excerpt": "Para que cada piso tenga sus propios papeles: qué te piden y por dónde empezar.",
+  "read": 5,
   "wam": "la propiedad horizontal de mi casa",
   "cta_h": "¿Quieres que cada piso tenga sus propios papeles?",
   "cta_p": "Cuéntame cuántos pisos o unidades tiene tu casa y si están en el catastro. Te digo si puedes ir directo a la propiedad horizontal o qué va antes.",
@@ -470,19 +470,19 @@
   "faq": [
    [
     "¿Qué es la propiedad horizontal?",
-    "Es el régimen que divide un inmueble en unidades independientes, como departamentos o locales, y define las áreas comunes. Permite que cada unidad tenga su propio registro y dueño."
+    "Es el trámite para que cada departamento, casa o local de un mismo inmueble tenga sus propios documentos y pueda tener un dueño distinto."
    ],
    [
     "¿Cuánto cuesta la propiedad horizontal en Guayaquil?",
-    "La ficha oficial del Municipio, actualizada en 2021, indica que el registro no tiene costo; conviene confirmarlo al ingresar. Se pagan los planos, el profesional responsable y luego la escritura y la inscripción."
+    "La ficha oficial dice que el registro municipal no tiene costo, pero es información de 2021: confírmalo en el Municipio. Aparte pagas planos, profesional, notaría e inscripción."
    ],
    [
     "¿Puedo hacer propiedad horizontal si un piso no tiene permiso?",
-    "Si hay aumentos que no constan en el catastro, la ficha del Municipio pide presentar primero el registro de construcción. Si ya están construidos sin permiso, la vía suele ser la regularización. Si la edificación ya existe, también se pide una aprobación de planos."
+    "Primero ese piso debe constar en el Municipio. Según cuándo se construyó, puede ir por la regularización."
    ],
    [
     "¿Qué son las alícuotas?",
-    "Son el porcentaje que le corresponde a cada unidad sobre el total del inmueble. Definen cuánto aporta cada dueño a los gastos comunes."
+    "El porcentaje que le corresponde a cada unidad dentro del inmueble. Se calcula con criterios técnicos y legales, considerando las áreas privadas y las comunes."
    ]
   ],
   "sources": [
@@ -491,24 +491,24 @@
    "<a href=\"https://www.gob.ec/gadmg/tramites/aprobacion-remodelacion-propiedad-horizontal\">gob.ec: Aprobación de remodelación en propiedad horizontal</a>",
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-79.pdf\">Municipio de Guayaquil: Gaceta 79, sexta reforma a la ordenanza de regularización de edificaciones (30 jun 2026)</a>"
   ],
-  "date": "2026-12-24",
-  "date_txt": "24 de diciembre de 2026",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/ph.svg",
-  "lamina_pie": "Cada piso pasa a ser una unidad con dueño propio. La escalera queda como área común.",
+  "lamina_pie": "Cada piso puede tener su propio dueño. La escalera queda como área común.",
   "grupo": "Quiero dividir o repartir",
   "claves": [
    [
-    "Sirve para",
+    "Te sirve para",
     "Separar pisos o locales"
    ],
    [
-    "Antes",
-    "Todo en Catastro"
+    "Revisa antes",
+    "Que todo conste en Catastro"
    ],
    [
-    "Se aprueba en",
+    "Lo aprueba",
     "El Municipio"
    ],
    [
@@ -521,13 +521,13 @@
   "slug": "regularizar-casa-de-padres-fallecidos",
   "cat": "Herencias",
   "title": "Regularizar la casa de padres fallecidos en Guayaquil",
-  "h1": "Regularizar la casa de padres fallecidos en Guayaquil: el orden correcto",
-  "desc": "Cómo regularizar en Guayaquil una casa heredada: posesión efectiva, trámite municipal que puede iniciar un solo heredero y formas de repartirla.",
-  "excerpt": "Qué papeles van primero, por qué un solo heredero puede iniciar la regularización y cómo repartir después.",
-  "date": "2026-12-23",
-  "date_txt": "24 de diciembre de 2026",
+  "h1": "Regularizar la casa de padres fallecidos en Guayaquil: qué va primero",
+  "desc": "Regularizar la casa de padres fallecidos en Guayaquil: qué va primero, quién puede iniciar el trámite municipal y cómo repartirla después entre hermanos.",
+  "excerpt": "Qué va primero, a quién acudir en cada paso y cómo repartir la casa después.",
+  "date": "2026-12-30",
+  "date_txt": "30 de diciembre de 2026",
   "verif": "diciembre de 2026",
-  "read": 4,
+  "read": 5,
   "wam": "la casa que heredamos",
   "cta_h": "¿En qué paso está tu familia?",
   "cta_p": "Cuéntame qué papeles tienen hoy. Te digo en qué paso están y qué sigue, antes de que gasten en algo que todavía no toca.",
@@ -535,15 +535,15 @@
   "faq": [
    [
     "¿Puedo regularizar la casa de mis padres fallecidos?",
-    "Sí. Primero se inscribe la posesión efectiva para que los herederos consten en el Registro de la Propiedad, y después se regulariza la construcción."
+    "Sí, si la casa cumple las condiciones de la ordenanza. Primero se inscribe la posesión efectiva, para que los herederos consten en el Registro de la Propiedad."
    ],
    [
     "¿Tienen que firmar todos los hermanos?",
-    "Para iniciar la regularización en Guayaquil basta uno de los copropietarios. Firman todos si se cambia el uso de suelo, si hay propiedad horizontal o si la obra ocupa dos predios o más."
+    "Para iniciar la regularización en Guayaquil basta uno de los copropietarios. Firman todos si se cambia el uso, si la casa ya está en propiedad horizontal o si la construcción ocupa dos terrenos o más."
    ],
    [
     "¿Hay que repartir la herencia antes de regularizar?",
-    "La reforma vigente de 2026 no lo pide: permite que cualquier copropietario inicie el trámite. El reparto se puede hacer después."
+    "La ordenanza no lo pide. Un copropietario puede iniciar el trámite y el reparto se decide después."
    ],
    [
     "¿El arquitecto hace la posesión efectiva?",
@@ -555,7 +555,7 @@
    "<a href=\"https://www.gob.ec/rpmr/tramites/posesion-efectiva\">gob.ec: Posesión efectiva</a> y <a href=\"https://www.expreso.ec/actualidad/posesion-efectiva-realizarlo-187233.html\">Expreso: qué es y dónde realizarla</a>",
    "<a href=\"https://guayaquil.gob.ec/wp-content/uploads/Documentos/Gacetas/Periodo%202023-2027/Gaceta-72.pdf\">Municipio de Guayaquil: Gaceta 72, ordenanza de fraccionamiento, fusión, validación y urbanización de predios (27 feb 2026)</a> (artículo 9.1.4)"
   ],
-  "date_mod": "2026-12-24",
+  "date_mod": "2026-12-30",
   "lamina": "laminas/herencia.svg",
   "lamina_pie": "El orden importa: cada paso prepara el siguiente.",
   "grupo": "Quiero dividir o repartir",
@@ -566,14 +566,14 @@
    ],
    [
     "Después",
-    "Regularizar la casa"
+    "La construcción"
    ],
    [
-    "Puede iniciarlo",
-    "Un solo copropietario"
+    "Inicia la regularización",
+    "Un heredero, con excepciones"
    ],
    [
-    "Plazo",
+    "Plazo para regularizar",
     "30 de junio de 2027"
    ]
   ]

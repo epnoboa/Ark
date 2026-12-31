@@ -42,9 +42,9 @@
     et.textContent=o==='nueva'?'¿Cuántos metros vas a construir en total?':'¿Cuántos metros vas a aumentar?';
     if(o==='nueva'){
       q='una casa nueva de '+m+' m²';
-      if(m<=350){h='Registro de construcción automático';li=['Puedes empezar cuando el sistema lo emite.','El Municipio revisa el proyecto al final, en la inspección.']}
-      else if(m<=1000){h='Registro preliminar y luego definitivo';li=['El preliminar vale 60 días y te permite empezar.','Mientras tanto, el Municipio revisa el proyecto.']}
-      else{h='Registro con revisión previa';li=['Empiezas cuando te entregan el certificado.']}
+      if(m<=350){h='Permiso automático (registro de construcción)';li=['Puedes empezar cuando el sistema lo emite.','No pasa por una revisión técnica previa: comprueba antes retiros y altura.']}
+      else if(m<=1000){h='Permiso provisional y luego definitivo';li=['El provisional se llama registro preliminar: vale 60 días y te permite empezar.','Mientras tanto, el Municipio revisa el proyecto.']}
+      else{h='Permiso con revisión previa de los planos';li=['Empiezas cuando te entregan el certificado.']}
       li.push('Vigencia: '+v(m)+'.');
     }else if(o==='ampliar'){
       q='ampliar mi casa '+m+' m²';
