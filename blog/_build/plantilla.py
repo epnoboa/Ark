@@ -150,7 +150,7 @@ def portada(posts):
         desc="Guías sobre permisos de construcción, regularización, inspección final y división de solar en Guayaquil, Samborondón y Durán, por el Arq. Mario Noboa.",
         url=url, ogtype="website", css='\n<link rel="stylesheet" href="blog.css">', schema=ld({"@context": "https://schema.org", "@type": "Blog", "name": "Blog de Arq. Mario Noboa", "url": url, "inLanguage": "es-EC"}),
         logo=LOGO, wam="una duda de mi casa", wa=WA) + f"""<main id="contenido"><div class="wrap">
-<div class="hub"><h1>Trámites y construcción en Guayaquil, explicados con su fuente</h1>
+<div class="hub"><h1>Todo lo que necesitas saber antes de construir o regularizar tu casa</h1>
 <p class="lead">Guías para propietarios de Guayaquil, Samborondón y Durán. Elige en qué momento estás.</p></div>
 {sec}</div>
 <section class="fin dk"><div class="wrap"><div><h2>¿No sabes por cuál empezar?</h2><p>Cuéntame qué tienes construido o qué quieres construir, y en qué cantón. Te digo qué trámite va primero.</p></div>
