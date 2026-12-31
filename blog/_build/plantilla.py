@@ -23,6 +23,11 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:type" content="{ogtype}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="es_EC">
+<meta property="og:site_name" content="Arq. Mario Noboa">
+<meta property="og:image" content="{img}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f2540">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fuentes/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,6 +44,12 @@ HEAD = """<!DOCTYPE html>
 
 def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + '</script>'
+
+def migas(p, url):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{DOM}/"},
+        {"@type": "ListItem", "position": 2, "name": "Blog", "item": f"{DOM}/blog"},
+        {"@type": "ListItem", "position": 3, "name": p["title"], "item": url}]}
 
 def citas(t):
     return re.sub(r'\[\[(\d+)\]\]', r'<sup class="r"><a href="#f\1" aria-label="Fuente \1">\1</a></sup>', t)
@@ -107,7 +118,7 @@ def articulo(p, otros):
     e = html.escape
     url = f'{DOM}/blog/{p["slug"]}.html'
     body = (BASE / "posts" / f'{p["slug"]}.html').read_text(encoding="utf-8")
-    schema = [{"@context": "https://schema.org", "@type": "Article", "headline": p["h1"], "description": p["desc"],
+    schema = [{"@context": "https://schema.org", "@type": "Article", "image": f'{DOM}/blog/compartir/{p["slug"]}.jpg', "headline": p["h1"], "description": p["desc"],
                "datePublished": p["date"], "dateModified": p.get("date_mod", p["date"]), "inLanguage": "es-EC", "mainEntityOfPage": url,
                "author": {"@type": "Person", "name": "Arq. Mario Noboa", "jobTitle": "Arquitecto"},
                "publisher": {"@type": "Organization", "name": "Arq. Mario Noboa"}},
@@ -122,7 +133,7 @@ def articulo(p, otros):
     body, lis, n = indice(body, toc)
     claves = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in p["claves"])
     sig = "".join(f'<li><a href="{o["slug"]}.html"><b>{e(o["h1"])}</b><span>{e(o["excerpt"])}</span></a></li>' for o in otros)
-    return rel(HEAD.format(title=e(p["title"]), desc=e(p["desc"]), url=url, ogtype="article", css="", schema="\n".join(ld(x) for x in schema), logo=LOGO, wam=e(p["wam"]), wa=WA) + f"""<main id="contenido"><article>
+    return rel(HEAD.format(title=e(p["title"]), desc=e(p["desc"]), url=url, ogtype="article", img=f'{DOM}/blog/compartir/{p["slug"]}.jpg', css="", schema="\n".join(ld(x) for x in schema + [migas(p, url)]), logo=LOGO, wam=e(p["wam"]), wa=WA) + f"""<main id="contenido"><article>
 <div class="wrap"><div class="abre"><div>
 <p class="ruta"><a href="index.html">Blog</a> / {e(p["cat"])}</p>
 <h1>{e(p["h1"])}</h1>
@@ -148,7 +159,7 @@ def portada(posts):
         f'<li><a href="{p["slug"]}.html"><img src="miniaturas/{p["slug"]}.svg" width="480" height="420" alt="" loading="lazy"><span><b>{e(p["h1"])}</b><span>{e(p["excerpt"])}</span></span></a></li>' for p in ps) + "</ul></section>" for g, ps in grupos.items())
     return HEAD.format(title="Blog: permisos, regularización y trámites en Guayaquil | Arq. Mario Noboa",
         desc="Guías sobre permisos de construcción, regularización, inspección final y división de solar en Guayaquil, Samborondón y Durán, por el Arq. Mario Noboa.",
-        url=url, ogtype="website", css='\n<link rel="stylesheet" href="blog.css">', schema=ld({"@context": "https://schema.org", "@type": "Blog", "name": "Blog de Arq. Mario Noboa", "url": url, "inLanguage": "es-EC"}),
+        url=url, ogtype="website", img=f"{DOM}/blog/compartir/portada.jpg", css='\n<link rel="stylesheet" href="blog.css">', schema=ld({"@context": "https://schema.org", "@type": "Blog", "name": "Blog de Arq. Mario Noboa", "url": url, "inLanguage": "es-EC"}),
         logo=LOGO, wam="una duda de mi casa", wa=WA) + f"""<main id="contenido"><div class="wrap">
 <div class="hub"><h1>Todo lo que necesitas saber antes de construir o regularizar tu casa</h1>
 <p class="lead">Guías para propietarios de Guayaquil, Samborondón y Durán. Elige en qué momento estás.</p></div>
@@ -165,4 +176,9 @@ for i, p in enumerate(posts):
 # La portada se abre como arknoboa.com/blog, sin barra final: sus rutas pasan por ../blog/ para que carguen igual en /blog, en /blog/ y en la carpeta.
 inicio = re.sub(r'(href|src)="(?!https?:|/|#|data:|\.\./)', r'\1="../blog/', portada(posts))
 (OUT / "index.html").write_text(inicio, encoding="utf-8")
+# Mapa de sitio y robots.txt, en la raíz
+urls = [(f"{DOM}/", None), (f"{DOM}/blog", max(p["date_mod"] for p in posts))] + [(f'{DOM}/blog/{p["slug"]}.html', p["date_mod"]) for p in posts]
+(OUT.parent / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
+    f"<url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n", encoding="utf-8")
+(OUT.parent / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOM}/sitemap.xml\n", encoding="utf-8")
 print("ok", len(posts))
