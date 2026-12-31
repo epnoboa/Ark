@@ -145,7 +145,7 @@ def portada(posts):
     for p in posts:
         grupos.setdefault(p["grupo"], []).append(p)
     sec = "".join(f'<section class="grupo"><h2>{e(g)}</h2><ul>' + "".join(
-        f'<li><a href="{p["slug"]}.html">{dibujo(p, True)}<span><b>{e(p["h1"])}</b><span>{e(p["excerpt"])}</span></span></a></li>' for p in ps) + "</ul></section>" for g, ps in grupos.items())
+        f'<li><a href="{p["slug"]}.html"><img src="miniaturas/{p["slug"]}.svg" width="480" height="420" alt="" loading="lazy"><span><b>{e(p["h1"])}</b><span>{e(p["excerpt"])}</span></span></a></li>' for p in ps) + "</ul></section>" for g, ps in grupos.items())
     return HEAD.format(title="Blog: permisos, regularización y trámites en Guayaquil | Arq. Mario Noboa",
         desc="Guías sobre permisos de construcción, regularización, inspección final y división de solar en Guayaquil, Samborondón y Durán, por el Arq. Mario Noboa.",
         url=url, ogtype="website", css='\n<link rel="stylesheet" href="blog.css">', schema=ld({"@context": "https://schema.org", "@type": "Blog", "name": "Blog de Arq. Mario Noboa", "url": url, "inLanguage": "es-EC"}),
