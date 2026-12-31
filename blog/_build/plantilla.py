@@ -177,7 +177,7 @@ for i, p in enumerate(posts):
 inicio = re.sub(r'(href|src)="(?!https?:|/|#|data:|\.\./)', r'\1="../blog/', portada(posts))
 (OUT / "index.html").write_text(inicio, encoding="utf-8")
 # Mapa de sitio y robots.txt, en la raíz
-urls = [(f"{DOM}/", None), (f"{DOM}/blog", max(p["date_mod"] for p in posts))] + [(f'{DOM}/blog/{p["slug"]}.html', p["date_mod"]) for p in posts]
+urls = [(f"{DOM}/", "2026-12-31"), (f"{DOM}/blog", max(p["date_mod"] for p in posts))] + [(f'{DOM}/blog/{p["slug"]}.html', p["date_mod"]) for p in posts]
 (OUT.parent / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"<url><loc>{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>\n" for u, d in urls) + "</urlset>\n", encoding="utf-8")
 (OUT.parent / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOM}/sitemap.xml\n", encoding="utf-8")
